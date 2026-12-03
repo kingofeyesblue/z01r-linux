@@ -1,8 +1,16 @@
 # ASUS ZenFone 5Z · Nura Linux
 
-[繁體中文](README.zh-TW.md) · [Installation guide](https://github.com/eyesblue/z01r-linux/blob/main/docs/INSTALL.en.md) · [Porting documentation](https://github.com/eyesblue/z01r-linux/blob/main/docs/porting/README.md)
+[繁體中文](README.zh-TW.md)
 
 This project provides a Linux 7.4-based Nura Console test image for the ASUS ZenFone 5Z (ZS620KL/Z01R). It boots to a text console with an on-screen keyboard. The Xfce desktop is available as an optional installation.
+
+## Table of contents
+
+- **Download and install** · [Download 14-r27.2](#download-14-r272) · [Installation and first login](#installation-and-first-login) · [Step-by-step installation guide](https://github.com/eyesblue/z01r-linux/blob/main/docs/INSTALL.en.md)
+- **Hardware and testing** · [Verified hardware](#verified-hardware) · [Hardware support by version](https://github.com/eyesblue/z01r-linux/blob/main/docs/HARDWARE.en.md) · [USB OTG, charging and thermal protection](https://github.com/eyesblue/z01r-linux/blob/main/docs/porting/USB-POWER.md)
+- **Porting history** · [Complete chronology](https://github.com/eyesblue/z01r-linux/blob/main/docs/porting/HISTORY.md) · [Technical chapters by subsystem](https://github.com/eyesblue/z01r-linux/blob/main/docs/porting/README.md) · [Userspace packages and dependencies](https://github.com/eyesblue/z01r-linux/blob/main/docs/porting/PACKAGES.md)
+- **Build and source code** · [Build with pmbootstrap](https://github.com/eyesblue/z01r-linux/blob/main/docs/BUILD-R27.en.md) · [Nura package recipes](https://github.com/eyesblue/z01r-linux/tree/z01r/pmaports-r27) · [Kernel source](https://github.com/eyesblue/z01r-linux/tree/z01r/integration) · [Kernel patch inventory](https://github.com/eyesblue/z01r-linux/blob/main/docs/porting/KERNEL-PATCHSET.md)
+- **Technical references** · [Kernel build and provenance (Chinese)](https://github.com/eyesblue/z01r-linux/blob/main/docs/RELEASE.md) · [Patch sources (Chinese)](https://github.com/eyesblue/z01r-linux/blob/main/docs/PATCHES.md) · [AI handoff](https://github.com/eyesblue/z01r-linux/blob/main/docs/porting/AI-HANDOFF.md)
 
 ## Download 14-r27.2
 
@@ -29,13 +37,3 @@ The first-login username is **`user`** and the initial password is **`00000000`*
 | Display and storage | Touch, on-screen keyboard, optional Xfce and four-way rotation; internal UFS and independent microSD boot. |
 | Communications and media | Wi-Fi, USB ECM/ACM, Bluetooth input and A2DP, built-in speakers/mic, 3.5 mm playback, Adreno graphics and tested Venus H.264 decoding. |
 | Sensors and wake | Motion and raw optical sensing, power and volume keys, and selected RTC, power-key and USB Hub suspend/resume tests. |
-
-[Hardware coverage by version](https://github.com/eyesblue/z01r-linux/blob/main/docs/HARDWARE.en.md) · [OTG, battery temperature and test limits](https://github.com/eyesblue/z01r-linux/blob/main/docs/porting/USB-POWER.md)
-
-## Development and history
-
-- [Hardware support and test coverage](https://github.com/eyesblue/z01r-linux/blob/main/docs/HARDWARE.en.md)
-- [Complete port chronology](https://github.com/eyesblue/z01r-linux/blob/main/docs/porting/HISTORY.md) · [Kernel fixes and userspace package changes](https://github.com/eyesblue/z01r-linux/blob/main/docs/porting/README.md)
-- [Build Nura Console with pmbootstrap](https://github.com/eyesblue/z01r-linux/blob/main/docs/BUILD-R27.en.md) · [Nura package recipes](https://github.com/eyesblue/z01r-linux/tree/z01r/pmaports-r27)
-- [Kernel source](https://github.com/eyesblue/z01r-linux/tree/z01r/integration) · [p61-r5 patch inventory](https://github.com/eyesblue/z01r-linux/blob/main/docs/porting/KERNEL-PATCHSET.md)
-- [AI technical handoff](https://github.com/eyesblue/z01r-linux/blob/main/docs/porting/AI-HANDOFF.md)
